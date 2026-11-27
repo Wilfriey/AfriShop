@@ -35,3 +35,77 @@ nav a {
     padding: 40px;
     text-align: center;
 }
+
+/* Section catalogue */
+#produits {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#produits h2 {
+    color: darkgreen;
+    margin-bottom: 10px;
+}
+
+.catalogue {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.carte-produit {
+    width: 280px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.carte-produit img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.carte-produit h3 {
+    color: darkgreen;
+}
+
+.carte-produit strong {
+    color: #228B22;
+    font-size: 18px;
+}
+
+/* Section contact */
+#contact {
+    background-color: #f5f5dc;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: darkgreen;
+    margin-bottom: 20px;
+}
+
+.informations-contact {
+    line-height: 1.8;
+}
+
+.informations-contact h3 {
+    color: darkgreen;
+    margin-top: 25px;
+}
+
+/* Pied de page */
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
